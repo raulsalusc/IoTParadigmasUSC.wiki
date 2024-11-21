@@ -18,6 +18,9 @@ Los sensores que se van a utilizar específicamente son:
 El grupo está formado por los siguientes miembros:
 
 Ivanildo
+
 Lidia
+
 Manuel José
+
 Raul José
