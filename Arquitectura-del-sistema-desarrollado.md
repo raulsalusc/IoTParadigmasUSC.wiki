@@ -1,4 +1,4 @@
-## Node-Red
+## Arquitectura
 
 Hemos desarollado una arquitectura con soporte Node-Red, formada por los siguientes sensores y actuadores:sensor de rotura de cristales, sensor de presencia, sensor magnético, botón de pánico y buzzer.
 Estos sensores forman parte de un sistema, IoT, de intrusión; que enviará datos a la nube de forma constante. La gestión de datos se hace con Node-Red, pudiendo acceder el cliente fácilmente a los mismos haciendo uso del dashboard asociado.
